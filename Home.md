@@ -2,7 +2,13 @@
 
 ## Introduction
 
-Ce wiki vise à fournir une documentation détaillée sur le projet **jardin**, une application conçue pour fournir une plateforme complète pour la gestion et le suivi des plantes et de leurs familles botaniques. Elle est conçue pour aider les utilisateurs, qu'ils soient jardiniers amateurs, botanistes, ou simplement passionnés de plantes, à cataloguer leurs collections de plantes selon diverses caractéristiques telles que le nom, la famille, l'origine, les besoins en arrosage, le type de substrat, et bien d'autres critères. Cette application vise à simplifier la gestion des soins des plantes, à faciliter l'accès à des informations détaillées sur chaque espèce, et à encourager le partage des connaissances au sein d'une communauté d'utilisateurs intéressés par la botanique.. Que vous soyez un utilisateur cherchant à comprendre comment tirer le meilleur parti de l'application ou un développeur souhaitant contribuer au projet, vous trouverez ici toutes les informations nécessaires.
+Ce wiki vise à fournir une documentation détaillée sur le projet **jardin**,
+
+une application conçue pour fournir une plateforme complète pour la gestion et le suivi des plantes et de leurs familles botaniques. Elle est conçue pour aider les utilisateurs, qu'ils soient jardiniers amateurs, botanistes, ou simplement passionnés de plantes, à cataloguer leurs collections de plantes selon diverses caractéristiques telles que le nom, la famille, l'origine, les besoins en arrosage, le type de substrat, et bien d'autres critères. 
+
+Cette application vise à simplifier la gestion des soins des plantes, à faciliter l'accès à des informations détaillées sur chaque espèce, et à encourager le partage des connaissances au sein d'une communauté d'utilisateurs intéressés par la botanique. 
+
+Que vous soyez un utilisateur cherchant à comprendre comment tirer le meilleur parti de l'application ou un développeur souhaitant contribuer au projet, vous trouverez ici toutes les informations nécessaires.
 
 ## Commencer
 

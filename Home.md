@@ -16,6 +16,6 @@
 
 ![Screenshot 2024-02-12 at 16-05-48 Jardin](https://github.com/svcrobotics/jardin/assets/18752469/22b2c049-27a2-4bd5-a49d-3902b00f3c4a)
 
-### Résultat de l'impression d'une famille de plante par défaut
+### Résultat de l'impression par défaut d'une famille de plante
 
 [Jardin.pdf](https://github.com/svcrobotics/jardin/files/14239785/Jardin.pdf)
